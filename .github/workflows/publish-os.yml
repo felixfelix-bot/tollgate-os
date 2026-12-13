@@ -299,7 +299,7 @@ jobs:
       - name: Fetch tollgate-wrt package from Nostr
         shell: bash
         env:
-          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay.tollgate.me"
+          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"
         run: |
           PACKAGE_VERSION="${{ needs.determine-versioning.outputs.tollgate_wrt_version }}"
           PACKAGE_AUTHOR="${{ needs.determine-versioning.outputs.tollgate_wrt_author }}"
@@ -526,7 +526,7 @@ jobs:
         id: publish_firmware
         shell: bash
         env:
-          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay.tollgate.me"
+          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"
           NSEC_HEX: ${{ secrets.NSEC }}
         run: |
           set -e  # Exit on any error
@@ -603,7 +603,7 @@ jobs:
         if: ${{ steps.publish_firmware.outputs.eventId != '' }}
         env:
           EVENT_ID: ${{ steps.publish_firmware.outputs.eventId }}
-          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay.tollgate.me"
+          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"
         run: |
           echo "Verifying event $EVENT_ID on relays..."
           FOUND=0

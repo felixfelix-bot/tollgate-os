@@ -27,7 +27,7 @@ inputs:
     required: true
   nostr_relays:
     description: 'Comma-separated list of Nostr relays'
-    default: 'wss://relay.damus.io,wss://nos.lol,wss://nostr.mom'
+    default: 'wss://relay.damus.io,wss://nos.lol,wss://nostr.mom,wss://relay2.orangesync.tech'
   base_packages:
     description: 'Base packages to include'
     default: >-

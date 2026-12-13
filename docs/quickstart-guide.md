@@ -8,7 +8,10 @@ This guide explains how to install TollGate OS by flashing a complete firmware i
 
 First, you need to select the correct firmware for your router model and copy it to the device.
 
-1.  Go to the latest release on the TollGate releases page.
+1.  Go to the latest release on the TollGate releases page —
+    [releases.orangesync.tech](https://releases.orangesync.tech) (canonical).
+    [releases.tollgate.me](https://releases.tollgate.me) still serves a stale
+    2026-07-01 bundle; prefer the former.
 2.  Find the TollGate OS `.bin` file that **exactly matches your router model** (e.g., `gl-mt3000.bin`, `glar300m16.bin`).
 3.  Copy the firmware to the `/tmp/` directory on your router. Replace `<model>.bin` with the name of the file you downloaded and `<router_ip>` with your router's current IP address.
 

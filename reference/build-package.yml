@@ -409,7 +409,7 @@ jobs:
         id: publish_package
         shell: bash
         env:
-          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay.tollgate.me"
+          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"
           NSEC_HEX: ${{ secrets.NSEC_HEX }}
         run: |
           set -e  # Exit on any error
@@ -483,7 +483,7 @@ jobs:
         if: ${{ steps.publish_package.outputs.eventId != '' }}
         env:
           EVENT_ID: ${{ steps.publish_package.outputs.eventId }}
-          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay.tollgate.me"
+          RELAYS: "wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"
         run: |
           echo "Verifying event $EVENT_ID on relays..."
           FOUND=0
